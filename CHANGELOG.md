@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.53-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Update package dependencies.
+
 ## [1.1.52] - 2026-12-01
 ### Changed
 - Update package dependencies. [#55595]
@@ -386,6 +393,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release.
 
+[1.1.53-alpha]: https://github.com/Automattic/i18n-check-webpack-plugin/compare/v1.1.52...v1.1.53-alpha
 [1.1.52]: https://github.com/Automattic/i18n-check-webpack-plugin/compare/v1.1.51...v1.1.52
 [1.1.51]: https://github.com/Automattic/i18n-check-webpack-plugin/compare/v1.1.50...v1.1.51
 [1.1.50]: https://github.com/Automattic/i18n-check-webpack-plugin/compare/v1.1.49...v1.1.50
